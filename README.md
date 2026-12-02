@@ -55,8 +55,6 @@ This repo itself is also a small sample of how I work: componentised Vue 3, tran
 
 Building a personal site is one of those things that always gets pushed to "next weekend". If this layout fits what you're looking for, **fork it and make it yours**, no need to ask. If you publish it and feel like sharing, I'd be glad to see it.
 
-<!-- TODO: Add a GIF showing how quick it is to update content, projects or styles -->
-
 ### What's included
 
 - A single-page home with hero, services/focus, stack, projects and contact.
@@ -81,3 +79,8 @@ git clone [https://github.com/](https://github.com/)<your-user>/<your-fork>.git
 cd <your-fork>
 npm install
 npm run dev
+```
+
+<div align="center">
+	<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2twcmRoaWRlc2MxNWhveXBqdnpsaHY0NWF1cTVtc2JkNzVlNm03bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/scZPhLqaVOM1qG4lT9/giphy.gif"></img>
+</div>
