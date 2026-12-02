@@ -83,9 +83,9 @@
           </ul>
 
           <div class="panel-foot">
-            <!-- Jumps to the contact form with this service already ticked -->
+            <!-- Jumps to the contact form with "Help with a project" already ticked -->
             <RouterLink
-              :to="{ name: 'home', query: { topic: item.id }, hash: '#contact' }"
+              :to="{ name: 'home', query: { topic: 'help' }, hash: '#contact' }"
               class="btn"
             >
               {{ t('services.interested') }} <span class="btn-arrow" aria-hidden="true">→</span>

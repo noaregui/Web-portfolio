@@ -1,6 +1,7 @@
 export default {
   slug: 'nativeappfront',
   featured: false,
+  art: 'wireframe',
   icon: 'layout',
   accent: '#6366f1',
   ai: false,

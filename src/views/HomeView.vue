@@ -1,71 +1,93 @@
 <template>
   <div class="home">
-    <!-- Hero -->
-    <section id="home" class="hero">
-      <div class="hero-text">
-        <p class="greeting">
-          <i18n-t keypath="home.greeting" scope="global">
-            <template #name><span class="name">Ainhoa</span></template>
-          </i18n-t>
-        </p>
-        <h1 class="headline">{{ t('home.headline') }}</h1>
-        <p class="lead">{{ t('home.lead') }}</p>
-        <!-- Technical detail line: quick to skip, useful for engineers -->
-        <ul class="tech" :aria-label="t('home.techLabel')">
-          <li v-for="item in tech" :key="item">{{ item }}</li>
-        </ul>
-        <div class="actions">
-          <a href="#projects" class="btn" @click.prevent="scrollToSection('projects')">
-            {{ t('home.ctaProjects') }} <span class="btn-arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="#contact" class="btn btn-quiet" @click.prevent="scrollToSection('contact')">
-            {{ t('home.ctaContact') }}
-          </a>
-          <a v-if="cv" :href="cv" class="btn btn-quiet cv-button" download>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" />
-            </svg>
-            {{ t('about.downloadCv') }}
-          </a>
+    <!-- Hero: fills the first screen, so the next band starts at its bottom edge -->
+    <section id="home" class="hero-screen">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="greeting">
+            <i18n-t keypath="home.greeting" scope="global">
+              <template #name><span class="name">Ainhoa</span></template>
+            </i18n-t>
+          </p>
+          <h1 class="headline">{{ t('home.headline') }}</h1>
+          <p class="lead">{{ t('home.lead') }}</p>
+          <!-- Technical detail line: quick to skip, useful for engineers -->
+          <ul class="tech" :aria-label="t('home.techLabel')">
+            <li v-for="item in tech" :key="item">{{ item }}</li>
+          </ul>
+          <div class="actions">
+            <a href="#projects" class="btn" @click.prevent="scrollToSection('projects')">
+              {{ t('home.ctaProjects') }} <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn btn-quiet" @click.prevent="scrollToSection('contact')">
+              {{ t('home.ctaContact') }}
+            </a>
+            <a v-if="cv" :href="cv" class="btn btn-quiet cv-button" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" />
+              </svg>
+              {{ t('home.downloadCv') }}
+            </a>
+          </div>
+          <SocialLinks class="hero-social" />
         </div>
-        <SocialLinks class="hero-social" />
-      </div>
-      <div class="hero-image">
-        <div class="avatar-ring">
-          <img src="@/assets/Avatar_web_sin_fondo.jpg" :alt="t('home.avatarAlt')" />
+        <div class="hero-image">
+          <div class="avatar-ring">
+            <img src="@/assets/Avatar_web_sin_fondo.jpg" :alt="t('home.avatarAlt')" />
+          </div>
         </div>
       </div>
     </section>
 
     <!--
-      Light bands: data-theme swaps every color token inside (theme.css).
-      Services and How I work are both for clients, so they share one band.
+      Sections alternate dark (page) and light bands, starting and ending dark:
+      home · services · stack · projects · contact.
+      data-theme="light" swaps every color token inside (theme.css).
     -->
-    <div class="band band-group" data-theme="light">
-      <section id="services" class="section">
-        <ServicesSection />
-      </section>
-
-      <section id="process" class="section">
-        <ProcessSection />
-      </section>
-    </div>
-
-    <section id="projects" class="section">
-      <div class="block-head">
-        <h2 class="block-title">{{ t('home.featured') }}</h2>
-        <RouterLink :to="{ name: 'projects' }" class="block-link">
-          {{ t('home.seeAll') }} <span aria-hidden="true">→</span>
-        </RouterLink>
-      </div>
-      <!-- Every project, compact; each opens its own page -->
-      <div class="project-grid">
-        <ProjectTile v-for="project in allProjects" :key="project.slug" :project="project" />
-      </div>
+    <section id="services" class="section band" data-theme="light">
+      <ServicesSection />
     </section>
 
-    <section id="about" class="section band" data-theme="light">
-      <AboutSection />
+    <section id="stack" class="section">
+      <StackSection />
+    </section>
+
+    <section id="projects" class="section band" data-theme="light">
+      <h2 class="block-title">{{ t('home.featured') }}</h2>
+      <!-- First PROJECTS_SHOWN projects (full rows: 2 featured + 3); the rest on demand -->
+      <TransitionGroup tag="div" name="tile" class="project-grid">
+        <ProjectTile v-for="project in shownProjects" :key="project.slug" :project="project" />
+      </TransitionGroup>
+      <!-- Reveal control: divider with a preview of the hidden projects -->
+      <button
+        v-if="hiddenCount > 0"
+        type="button"
+        class="reveal"
+        :class="{ open: showAllProjects }"
+        :aria-expanded="showAllProjects"
+        @click="showAllProjects = !showAllProjects"
+      >
+        <span class="reveal-line" aria-hidden="true"></span>
+        <span class="reveal-pill">
+          <span v-if="!showAllProjects" class="reveal-stack" aria-hidden="true">
+            <span
+              v-for="(project, index) in hiddenProjects"
+              :key="project.slug"
+              class="reveal-chip"
+              :style="{ '--a': artPalette(project.art).a, '--i': index }"
+            >
+              <ProjectIcon :name="project.icon" />
+            </span>
+          </span>
+          <span class="reveal-label">
+            {{ showAllProjects ? t('home.showLess') : t('home.showMore') }}
+          </span>
+          <svg class="reveal-chevron" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </span>
+        <span class="reveal-line" aria-hidden="true"></span>
+      </button>
     </section>
 
     <section id="contact" class="section">
@@ -75,16 +97,17 @@
 </template>
 
 <script setup>
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import ContactCard from '@/components/ContactCard.vue'
+import ProjectIcon from '@/components/ProjectIcon.vue'
 import ProjectTile from '@/components/ProjectTile.vue'
-import AboutSection from '@/components/sections/AboutSection.vue'
-import ProcessSection from '@/components/sections/ProcessSection.vue'
 import ServicesSection from '@/components/sections/ServicesSection.vue'
+import StackSection from '@/components/sections/StackSection.vue'
 import SocialLinks from '@/components/SocialLinks.vue'
 import { scrollToSection, useSectionSpy } from '@/composables/useSections'
 import { cvUrl } from '@/data/cv'
+import { artPalette } from '@/data/artPalettes'
 import { localizeProject, projects } from '@/data/projects'
 
 const { t, tm, rt, locale } = useI18n()
@@ -96,10 +119,19 @@ const tech = computed(() => tm('home.tech').map((item) => rt(item)))
 // One-page Home: the navbar highlights the section in view
 useSectionSpy()
 
-// Same order as the Projects page (src/data/projects/index.js)
+// Order comes from src/data/projects/index.js
 const allProjects = computed(() =>
   projects.map((project) => localizeProject(project, locale.value)),
 )
+
+// Home shows the first few; "Show more" reveals the rest
+const PROJECTS_SHOWN = 5
+const showAllProjects = ref(false)
+const shownProjects = computed(() =>
+  showAllProjects.value ? allProjects.value : allProjects.value.slice(0, PROJECTS_SHOWN),
+)
+const hiddenProjects = computed(() => allProjects.value.slice(PROJECTS_SHOWN))
+const hiddenCount = computed(() => hiddenProjects.value.length)
 </script>
 
 <style scoped>
@@ -125,13 +157,6 @@ const allProjects = computed(() =>
   color: var(--color-text);
 }
 
-/* Two sections in one band: same spacing as between sections */
-.band-group {
-  display: flex;
-  flex-direction: column;
-  gap: 5rem;
-}
-
 .band::before {
   content: '';
   position: absolute;
@@ -141,6 +166,12 @@ const allProjects = computed(() =>
 }
 
 /* ===== Hero ===== */
+/* First screen: the hero card, centered (sized for desktop in "Full-screen sections") */
+.hero-screen {
+  display: grid;
+  align-content: center;
+}
+
 .hero {
   position: relative;
   overflow: hidden;
@@ -272,14 +303,6 @@ const allProjects = computed(() =>
 }
 
 /* ===== Blocks ===== */
-.block-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
 .block-title {
   font-family: var(--font-display);
   font-size: clamp(1.6rem, 3vw, 2.1rem);
@@ -298,29 +321,215 @@ const allProjects = computed(() =>
   background: var(--title-bar);
 }
 
-.block-link {
-  font-weight: 600;
-  color: var(--color-accent-soft);
-}
-
-.block-link span {
-  display: inline-block;
-  transition: transform 0.2s ease;
-}
-
-.block-link:hover span {
-  transform: translateX(4px);
-}
-
-/* Projects: compact grid with all of them */
+/*
+ * Projects: 6-column grid. The two featured projects take half a row each,
+ * the rest a third, so every row is full (2 + 3 + 3).
+ */
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.project-grid > * {
+  grid-column: span 2;
+}
+
+.project-grid > .featured {
+  grid-column: span 3;
+}
+
+/* ===== Reveal control ===== */
+.reveal {
+  display: flex;
+  align-items: center;
   gap: 1rem;
+  width: 100%;
+  margin-top: 2rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+.reveal-line {
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+  transition: background-color 0.25s ease;
+}
+
+.reveal:hover .reveal-line,
+.reveal:focus-visible .reveal-line {
+  background: color-mix(in srgb, var(--color-text-strong) 45%, transparent);
+}
+
+.reveal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.45rem 0.9rem 0.45rem 0.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background: var(--color-card-gradient-start);
+  box-shadow: var(--shadow-card);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.reveal.open .reveal-pill {
+  padding-left: 0.9rem;
+}
+
+.reveal:hover .reveal-pill {
+  border-color: color-mix(in srgb, var(--color-text-strong) 40%, transparent);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.reveal:focus-visible {
+  outline: none;
+}
+
+.reveal:focus-visible .reveal-pill {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Hidden projects as overlapping squares; they fan out on hover */
+.reveal-stack {
+  display: inline-flex;
+}
+
+.reveal-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  color: #fff;
+  background-color: var(--a);
+  border: 2px solid var(--color-card-gradient-start);
+  transition:
+    margin 0.25s ease,
+    transform 0.25s ease;
+  transition-delay: calc(var(--i) * 30ms);
+}
+
+.reveal-chip + .reveal-chip {
+  margin-left: -9px;
+}
+
+.reveal-chip :deep(svg) {
+  width: 15px;
+  height: 15px;
+}
+
+.reveal:hover .reveal-chip + .reveal-chip {
+  margin-left: 3px;
+}
+
+.reveal:hover .reveal-chip {
+  transform: translateY(-2px);
+}
+
+.reveal-label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--color-text-strong);
+}
+
+.reveal-chevron {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--color-text-strong);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.25s ease;
+}
+
+.reveal:hover .reveal-chevron {
+  transform: translateY(2px);
+}
+
+.reveal.open .reveal-chevron {
+  transform: rotate(180deg);
+}
+
+.reveal.open:hover .reveal-chevron {
+  transform: rotate(180deg) translateY(2px);
+}
+
+/* Revealed projects fade and rise in, one after another */
+.tile-enter-active {
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+.tile-enter-active:nth-child(6) {
+  transition-delay: 0.05s;
+}
+
+.tile-enter-active:nth-child(7) {
+  transition-delay: 0.12s;
+}
+
+.tile-enter-active:nth-child(8) {
+  transition-delay: 0.19s;
+}
+
+.tile-enter-from {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.tile-leave-active {
+  display: none;
+}
+
+/* ===== Full-screen sections (desktop) =====
+ * Each section fills at least one screen below the navbar (72px) with its
+ * content centered, and the navbar links scroll it right under the bar
+ * (scrollToSection), so a section is always seen on its own whatever the
+ * screen height. Gaps between sections become padding inside them. The hero
+ * also subtracts the top padding above it (.app-layout + .home, 2rem each).
+ */
+@media (min-width: 1025px) {
+  .home {
+    gap: 0;
+  }
+
+  .band {
+    padding-block: 0;
+  }
+
+  .hero-screen {
+    min-height: calc(100svh - 72px - 4rem);
+  }
+
+  .section {
+    min-height: calc(100svh - 72px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 4rem;
+  }
 }
 
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-grid > *,
+  .project-grid > .featured {
+    grid-column: span 1;
+  }
+
   .hero {
     grid-template-columns: 1fr;
     padding: 2.5rem 1.75rem;
@@ -334,10 +543,6 @@ const allProjects = computed(() =>
 
   .avatar-ring {
     width: 160px;
-  }
-
-  .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -357,10 +562,6 @@ const allProjects = computed(() =>
     padding-block: 3.5rem;
   }
 
-  .band-group {
-    gap: 3.5rem;
-  }
-
   .hero {
     padding: 2rem 1.4rem;
   }
@@ -368,6 +569,14 @@ const allProjects = computed(() =>
   .headline {
     font-size: clamp(1.8rem, 8vw, 2.2rem);
     overflow-wrap: break-word;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-chip,
+  .reveal-chevron,
+  .tile-enter-active {
+    transition: none;
   }
 }
 </style>

@@ -282,7 +282,6 @@ watch(
 }
 
 /* Mobile: links collapse into a list under the bar */
-/* Six links need room: collapse them into the burger menu below 1024px */
 @media (max-width: 1024px) {
   .navbar-bar {
     flex-wrap: wrap;

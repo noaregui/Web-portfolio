@@ -1,6 +1,7 @@
 export default {
   slug: 'chatgpt',
   featured: false,
+  art: 'generate',
   icon: 'pen',
   accent: '#f59e0b',
   ai: true,

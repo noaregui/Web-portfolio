@@ -1,6 +1,7 @@
 export default {
   slug: 'vapi',
   featured: false,
+  art: 'call',
   icon: 'phone',
   accent: '#ec4899',
   ai: true,

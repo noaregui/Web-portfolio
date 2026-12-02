@@ -1,6 +1,7 @@
 export default {
   slug: 'botpress',
   featured: false,
+  art: 'chat',
   icon: 'bot',
   accent: '#3b82f6',
   ai: true,

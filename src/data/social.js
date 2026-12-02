@@ -1,6 +1,6 @@
 /**
  * Social / contact links, shared by the Home hero (SocialLinks) and the
- * Contact page. `handle` (optional) is the short text shown on the Contact page.
+ * Contact section. `handle` (optional) is the short text shown in Contact.
  */
 
 export const socialLinks = [

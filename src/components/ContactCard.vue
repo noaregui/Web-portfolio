@@ -110,16 +110,14 @@ import { ref, watch } from 'vue'
 import emailjs from '@emailjs/browser'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
-import { services } from '@/data/services'
 import { socialLinks } from '@/data/social'
 
 const { t } = useI18n()
 const route = useRoute()
 
-// One per service, plus recruiters and the "I don't know yet" way out.
-// Labels: `contact.topics.<id>` in src/locales/*.json
-const UNSURE = 'unsure'
-const TOPICS = [...services.map((service) => service.id), 'job', 'other', UNSURE]
+// Why people write: recruiters, curiosity about a project, a hand with theirs
+// or anything else. Labels: `contact.topics.<id>` in src/locales/*.json
+const TOPICS = ['role', 'projects', 'help', 'other']
 
 // Email first: it's the most direct channel
 const CHANNELS = [...socialLinks].sort((a, b) => (b.name === 'Email') - (a.name === 'Email'))
@@ -127,19 +125,14 @@ const CHANNELS = [...socialLinks].sort((a, b) => (b.name === 'Email') - (a.name 
 const emptyForm = () => ({ topics: [], name: '', email: '', message: '' })
 const form = ref(emptyForm())
 
-// "Not sure yet" can't be combined with a concrete topic, and vice versa
 function toggleTopic(topic) {
   const topics = form.value.topics
-  if (topics.includes(topic)) {
-    form.value.topics = topics.filter((item) => item !== topic)
-  } else if (topic === UNSURE) {
-    form.value.topics = [UNSURE]
-  } else {
-    form.value.topics = [...topics.filter((item) => item !== UNSURE), topic]
-  }
+  form.value.topics = topics.includes(topic)
+    ? topics.filter((item) => item !== topic)
+    : [...topics, topic]
 }
 
-// "I'm interested" on a service links here with ?topic=<id>: tick it
+// "Get in touch" on a service links here with ?topic=help: tick it
 watch(
   () => route.query.topic,
   (topic) => {

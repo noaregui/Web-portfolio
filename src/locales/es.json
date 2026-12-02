@@ -7,8 +7,7 @@
     "home": "Inicio",
     "services": "Lo que desarrollo",
     "projects": "Proyectos",
-    "process": "Cómo trabajo",
-    "about": "Sobre mí",
+    "stack": "Stack",
     "contact": "Contacto",
     "menu": "Menú"
   },
@@ -24,49 +23,42 @@
     "ctaProjects": "Ver proyectos",
     "ctaContact": "Contactar",
     "featured": "Proyectos que he construido",
-    "seeAll": "Ver todos los proyectos",
-    "avatarAlt": "Avatar ilustrado de Ainhoa"
+    "avatarAlt": "Avatar ilustrado de Ainhoa",
+    "downloadCv": "Descargar CV",
+    "showMore": "Ver más",
+    "showLess": "Ver menos"
   },
   "contact": {
-    "titleStart": "Hablemos de",
-    "titleEnd": "tu proyecto",
-    "subtitle": "Cuéntame qué necesitas y te responderé lo antes posible. Si todavía no lo tienes claro, no pasa nada: lo vemos juntos.",
+    "titleStart": "Ponte en",
+    "titleEnd": "contacto",
+    "subtitle": "Si eres recruiter, quieres saber más de alguno de mis proyectos o te vendría bien una mano con el tuyo, escríbeme. Te responderé lo antes posible.",
     "name": "Nombre",
     "namePlaceholder": "Tu nombre",
     "email": "Email",
     "emailPlaceholder": "tu{'@'}email.com",
     "message": "Mensaje",
-    "messagePlaceholder": "Cuéntame tu idea, tu proyecto o simplemente saluda 🙂",
+    "messagePlaceholder": "Cuéntame qué te gustaría saber o en qué te puedo echar una mano.",
     "send": "Enviar mensaje",
     "sending": "Enviando...",
-    "success": "✅ ¡Mensaje enviado correctamente!",
-    "error": "❌ Algo ha ido mal. Inténtalo de nuevo.",
-    "topicLabel": "¿De qué quieres hablar?",
-    "topicHint": "Puedes marcar varias opciones.",
+    "success": "Mensaje enviado. Te responderé pronto.",
+    "error": "No se ha podido enviar el mensaje. Inténtalo de nuevo o escríbeme por email.",
+    "topicLabel": "¿Sobre qué me escribes?",
+    "topicHint": "Opcional. Puedes marcar varias.",
     "topicsPrefix": "Temas",
     "topics": {
-      "web": "Página web",
-      "apps": "Aplicación web",
-      "assistants": "Asistente de IA",
-      "automation": "Automatización",
-      "voice": "Agente de voz o chatbot",
-      "job": "Oferta de empleo",
-      "other": "Otra cosa",
-      "unsure": "Aún no lo sé"
+      "role": "Oportunidad profesional",
+      "projects": "Mis proyectos",
+      "help": "Ayuda con un proyecto",
+      "other": "Otra cosa"
     }
   },
-  "about": {
-    "avatarAlt": "Avatar de Ainhoa programando con un portátil",
-    "title": "Full Stack Developer especializada en **IA** aplicada",
-    "intro": [
-      "Desarrollo plataformas con IA para diversos sectores. Trabajo con **sistemas RAG** sobre bases de conocimiento, **agentes con herramientas y skills**, salidas estructuradas y mecanismos para **controlar y evaluar** lo que genera la IA, sobre arquitecturas cloud preparadas para producción."
-    ],
-    "downloadCv": "Descargar CV",
-    "skillsTitle": "Con qué trabajo",
-    "skills": {
+  "stack": {
+    "title": "Stack tecnológico",
+    "lead": "Las tecnologías con las que trabajo en cada parte de un proyecto.",
+    "groups": {
       "ai": {
         "title": "IA aplicada",
-        "text": "RAG sobre bases de conocimiento, agentes con herramientas y evaluación de modelos (LLM-as-a-judge)."
+        "text": "RAG sobre bases de conocimiento, agentes con herramientas y evaluación de lo que generan los modelos."
       },
       "backend": {
         "title": "Backend",
@@ -78,7 +70,7 @@
       },
       "cloud": {
         "title": "Cloud y forma de trabajar",
-        "text": "Infraestructura cloud, CI y una forma de trabajar guiada por especificaciones, con agentes de IA integrados en el flujo."
+        "text": "Infraestructura cloud, CI y desarrollo guiado por especificaciones, con agentes de IA en el flujo."
       }
     }
   },
@@ -153,47 +145,12 @@
       }
     }
   },
-  "process": {
-    "title": "Cómo trabajo",
-    "lead": "Cada proyecto es distinto y lo adapto a ti. Lo que no cambia:",
-    "principles": {
-      "direct": {
-        "title": "Trato directo",
-        "text": "Hablas conmigo de principio a fin, sin intermediarios ni tecnicismos innecesarios."
-      },
-      "business": {
-        "title": "Primero, entender tu negocio",
-        "text": "Antes de escribir código, entiendo cómo trabajas y te propongo la solución más sencilla que funcione."
-      },
-      "grow": {
-        "title": "Empezar pequeño, crecer después",
-        "text": "Arrancamos con lo que necesitas hoy y lo ampliamos cuando haga falta, sin rehacerlo todo."
-      }
-    },
-    "modelsTitle": "Formas de colaborar",
-    "models": {
-      "fixed": {
-        "title": "Proyecto cerrado",
-        "text": "Alcance y precio acordados desde el principio."
-      },
-      "hourly": {
-        "title": "Por horas",
-        "text": "Con estimación previa y avance por fases."
-      },
-      "support": {
-        "title": "Soporte mensual",
-        "text": "Mantenimiento y mejoras continuas."
-      }
-    }
-  },
   "projects": {
-    "title": "PROYECTOS",
-    "subtitle": "Aquí encontrarás una selección de proyectos en los que he trabajado: aplicaciones reales y cuidadas que reflejan mis habilidades, mi creatividad y mi experiencia técnica. Cada proyecto muestra mi capacidad para crear aplicaciones escalables, mantenibles y fáciles de usar con distintas tecnologías.",
     "aiBadge": "IA"
   },
   "project": {
     "technologies": "Tecnologías",
-    "back": "Todos los proyectos",
+    "back": "Volver a proyectos",
     "highlights": "Puntos clave",
     "prevProject": "Proyecto anterior",
     "nextProject": "Proyecto siguiente",

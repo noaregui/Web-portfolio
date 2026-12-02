@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '@/views/HomeView.vue'
-import { NAV_OFFSET } from '@/composables/useSections'
+import { navOffset } from '@/composables/useSections'
 import { getProject, projects } from '@/data/projects'
 
 // Old top-level project URLs (e.g. /vapi) keep working by redirecting to /projects/:slug.
@@ -14,7 +14,7 @@ const router = createRouter({
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition
     // Home sections: leave room for the sticky navbar
-    if (to.hash) return { el: to.hash, top: NAV_OFFSET, behavior: 'smooth' }
+    if (to.hash) return { el: to.hash, top: navOffset(), behavior: 'smooth' }
     return { top: 0 }
   },
   routes: [
@@ -27,12 +27,13 @@ const router = createRouter({
     {
       path: '/about',
       name: 'about',
-      redirect: (to) => ({ name: 'home', query: to.query, hash: '#about' }),
+      redirect: (to) => ({ name: 'home', query: to.query, hash: '#stack' }),
     },
+    // Old page, now a section of the Home
     {
       path: '/projects',
       name: 'projects',
-      component: () => import('@/views/ProjectsView.vue'),
+      redirect: (to) => ({ name: 'home', query: to.query, hash: '#projects' }),
     },
     {
       path: '/projects/:slug',
