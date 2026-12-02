@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ainhoa León · Portfolio
+# Portfolio
 
 **Full Stack Developer specialising in applied AI.**<br>
 I build software with LLMs, RAG, AI agents and real-time voice, from the database to the interface.
@@ -23,8 +23,6 @@ Hi! This repo serves two purposes:
 
 - **If you're a recruiter or hiring manager**, it's a quick overview of what I build and where to see the full work.
 - **If you're building your own portfolio** (and putting it off, as we all do), you're welcome to fork this setup and adapt it to yours.
-
-<!-- TODO: Add a short GIF showing the transition across sections or key parts of the site -->
 
 ## For recruiters
 
@@ -49,7 +47,9 @@ This repo itself is also a small sample of how I work: componentised Vue 3, tran
   <img src="docs/projects.gif" alt="Project cards animating on hover" width="720">
 </div>
 
-<!-- TODO: Add an extra GIF if you want to showcase a project detail page or mobile view -->
+<div align="center">
+	<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWxqdGl2djlkb20zdW15Y2I5OWNnNzlnNGF4MW9kaWVlaTEzenI3NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WoWm8YzFQJg5i/giphy.gif"></img>
+</div>
 
 ## Making your own portfolio
 
