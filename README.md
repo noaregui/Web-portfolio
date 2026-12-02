@@ -66,10 +66,6 @@ Building a personal site is one of those things that always gets pushed to "next
 - Vitest test suite and GitHub Actions workflow set up.
 - One-command deploy to GitHub Pages.
 
-<div align="center">
-  <img src="docs/project-page.png" alt="Project detail page with header and the start of the How it works diagram" width="720">
-</div>
-
 ### Getting started
 
 You'll need Node.js `^20.19.0 || >=22.12.0`.
