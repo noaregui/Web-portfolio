@@ -1,7 +1,7 @@
 /**
- * Skill groups, shown in the About section of the Home.
- * Titles and descriptions are translated in src/locales/*.json under
- * `about.skills.<id>`; the items are tech names. `icon` is a ProjectIcon name.
+ * Tech stack groups, shown in the Home "stack" section.
+ * Group titles are translated in src/locales/*.json under `stack.groups.<id>`;
+ * the items are tech names. `icon` is a ProjectIcon name.
  */
 
 export const skills = [

@@ -1,6 +1,7 @@
 export default {
   slug: 'meta',
   featured: false,
+  art: 'flow',
   icon: 'message',
   accent: '#22c55e',
   ai: false,

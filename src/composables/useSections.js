@@ -9,10 +9,17 @@ import { onBeforeUnmount, onMounted, readonly, ref } from 'vue'
  */
 
 // In page order. Labels are `nav.<id>` in src/locales/*.json.
-export const SECTIONS = ['home', 'services', 'process', 'projects', 'about', 'contact']
+export const SECTIONS = ['home', 'services', 'stack', 'projects', 'contact']
 
-// Height of the sticky navbar, so a section's title isn't hidden under it
-export const NAV_OFFSET = 88
+// Desktop sections fill the screen below the navbar (HomeView.vue): there they
+// land right under the bar. On smaller screens leave some room above the title.
+const DESKTOP = '(min-width: 1025px)'
+const MOBILE_GAP = 16
+
+export function navOffset() {
+  const bar = document.querySelector('.navbar-bar')?.offsetHeight ?? 72
+  return window.matchMedia(DESKTOP).matches ? bar : bar + MOBILE_GAP
+}
 
 const active = ref(null)
 export const activeSection = readonly(active)
@@ -25,7 +32,7 @@ function prefersReducedMotion() {
 export function scrollToSection(id) {
   const el = document.getElementById(id)
   const top =
-    !el || id === SECTIONS[0] ? 0 : el.getBoundingClientRect().top + window.scrollY - NAV_OFFSET
+    !el || id === SECTIONS[0] ? 0 : el.getBoundingClientRect().top + window.scrollY - navOffset()
   window.scrollTo({ top, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
 }
 

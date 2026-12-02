@@ -8,7 +8,9 @@
     <p class="subtitle">{{ t('notFound.subtitle') }}</p>
     <div class="actions">
       <RouterLink to="/" class="btn">{{ t('notFound.home') }}</RouterLink>
-      <RouterLink to="/projects" class="btn btn-quiet">{{ t('notFound.projects') }}</RouterLink>
+      <RouterLink :to="{ name: 'home', hash: '#projects' }" class="btn btn-quiet">{{
+        t('notFound.projects')
+      }}</RouterLink>
     </div>
   </section>
 </template>

@@ -2,6 +2,7 @@
 export default {
   slug: 'ai-procurement-copilot',
   featured: true,
+  art: 'citations',
   icon: 'scale',
   accent: '#8b5cf6',
   ai: true,

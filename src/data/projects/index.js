@@ -1,20 +1,21 @@
 /**
  * Portfolio projects.
  *
- * Each project lives in its own file in this folder and renders at
- * /projects/:slug and as a card in the Projects page (in the order below).
+ * Each project lives in its own file in this folder. It shows as a card in
+ * the Home "projects" section (in the order below) and as a page at
+ * /projects/:slug.
  *
  * To add a project: copy an existing file, change the slug and the
  * texts in every language (`content.en`, `content.es`, `content.eu`), then
  * add it to the `projects` list.
  *
- * Projects page card: `icon` (see src/components/ProjectIcon.vue) and `accent`
- * color; `featured` projects get a bigger card that also lists
- * `card.highlights`; `ai` adds an "AI" badge; `tags` are the main technologies
- * (the full list is `technologies`, per language).
+ * Home card: `art` picks the illustration (src/components/ProjectArt.vue);
+ * `featured` projects get a bigger card; `ai` adds an "AI" badge; `tags` are
+ * the main technologies (the full list is `technologies`, per language).
  *
- * Project page: `flowIcons` + `content.<lang>.flow` (same length) draw the
- * "How it works" diagram, one step per item.
+ * Project page: `icon` (src/components/ProjectIcon.vue) and `accent` color for
+ * the header, `card.highlights` in the sidebar, and `flowIcons` +
+ * `content.<lang>.flow` (same length) for the "How it works" diagram.
  *
  * Section `content` items:
  * - a string renders as a paragraph

@@ -1,6 +1,7 @@
 export default {
   slug: 'nativeappback',
   featured: false,
+  art: 'database',
   icon: 'database',
   accent: '#06b6d4',
   ai: false,

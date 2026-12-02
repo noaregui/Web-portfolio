@@ -2,6 +2,7 @@
 export default {
   slug: 'ai-medical-reports',
   featured: true,
+  art: 'dictation',
   icon: 'mic',
   accent: '#14b8a6',
   ai: true,
