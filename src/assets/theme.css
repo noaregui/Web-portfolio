@@ -14,33 +14,24 @@
 
   /* Page and surfaces */
   --color-bg: #0c1016;
-  --color-bg-gradient-start: #0d1117;
-  --color-bg-gradient-end: #0b0f14;
   --color-surface: #0d1117;
   --color-surface-hover: #21262c;
-  --color-surface-raised: #1c1c1c;
   --color-card-gradient-start: #131924;
   --color-card-gradient-end: #1e232e;
   --color-chip: #353141;
-  --color-indicator: #555555;
   --color-card-outline: transparent;
-  --color-toggle-track: #f4f4f5;
 
   /*
    * Theme "mood". The dark theme stands out on its own, so these are off here;
    * the light theme turns them on to avoid a flat, washed-out page.
    * - page-backdrop: colored glows painted behind the whole page
-   * - card-tint / card-accent-outline: how much of each card's --accent color
-   *   (service, project) bleeds into its background and outline
    * - title-bar: the small bar under section titles
    */
   --page-backdrop: none;
-  --card-tint: 0%;
-  --card-accent-outline: 0%;
   --title-bar: var(--color-accent);
 
   /*
-   * Decorated feature cards (Contact): dot grid + glows. Strengths are % of
+   * Decorated cards (Services panel, Contact): dot grid + glows. Strengths are % of
    * --deco-color mixed into transparent.
    */
   --deco-color: var(--color-accent);
@@ -52,43 +43,27 @@
   /* Borders */
   --color-border: #2d3748;
   --color-border-subtle: rgba(255, 255, 255, 0.2);
-  --color-avatar-border: #0e1217;
 
   /* Text */
   --color-text-strong: #ffffff;
   --color-text: #e0e0e0;
-  --color-text-soft: #d1d5db;
-  --color-text-light: #cccccc;
   --color-text-muted: #9ca3af;
   --color-text-subtle: #898888;
   --color-text-faint: rgba(255, 255, 255, 0.4);
 
   /* Brand accent (same in every theme) */
   --color-accent: #6b46c1;
-  --color-accent-hover: #7b5fd3;
   --color-accent-soft: #a37feb;
   --color-button: #642fae;
   --color-on-accent: #ffffff;
 
-  /* Links, status */
-  --color-link: #9bbcff;
-  --color-link-hover: #c3d7ff;
+  /* Status */
   --color-success: #22c55e;
   --color-error: #ef4444;
 
-  /* Decorative */
-  --color-name-gradient-start: #3b82f6;
-  --color-name-gradient-end: #60a5fa;
-  --color-name-fallback: #4d3ee6;
-  --color-grid-dot: rgba(8, 126, 126, 0.3);
-  --color-grid-line-h: rgba(138, 43, 226, 0.15);
-  --color-grid-line-v: rgba(29, 78, 216, 0.15);
-
   /* Shadows */
-  --shadow-navbar: 0 2px 6px rgba(0, 0, 0, 0.5);
   --shadow-card: 0 8px 20px rgba(0, 0, 0, 0.35);
   --shadow-card-hover: 0 12px 28px rgba(0, 0, 0, 0.5);
-  --shadow-project-card-hover: 0 10px 25px rgba(0, 0, 0, 0.4);
 
   /* Typography */
   --font-display: 'Poppins', sans-serif;
@@ -103,17 +78,12 @@
    * sit a step above the page but never reach #fff.
    */
   --color-bg: #e8ebf2;
-  --color-bg-gradient-start: #edf0f6;
-  --color-bg-gradient-end: #e2e6ef;
   --color-surface: #f0f3f8;
   --color-surface-hover: #dce2ed;
-  --color-surface-raised: #24292f;
   --color-card-gradient-start: #f5f7fb;
   --color-card-gradient-end: #e5eaf5;
   --color-chip: #d9e0ef;
-  --color-indicator: #b1b9c9;
   --color-card-outline: rgba(30, 41, 82, 0.1);
-  --color-toggle-track: #d8deea;
 
   /* Mood: blue/indigo glows behind the page and accent-tinted cards */
   --page-backdrop:
@@ -121,8 +91,6 @@
     radial-gradient(45rem 35rem at 100% 15%, rgba(14, 165, 233, 0.14), transparent 65%),
     radial-gradient(55rem 45rem at 85% 100%, rgba(59, 130, 246, 0.13), transparent 65%),
     radial-gradient(40rem 30rem at 10% 90%, rgba(6, 182, 212, 0.08), transparent 65%);
-  --card-tint: 10%;
-  --card-accent-outline: 28%;
   --title-bar: linear-gradient(90deg, #4f46e5, #0ea5e9);
 
   /* Decorated cards: like dark but without the dot grid, softer indigo/sky glows */
@@ -135,13 +103,10 @@
   /* Borders */
   --color-border: #c9d0dd;
   --color-border-subtle: rgba(30, 41, 82, 0.14);
-  --color-avatar-border: #d8deea;
 
   /* Text: slate greys with a cool tint to match the surfaces */
   --color-text-strong: #0f172a;
   --color-text: #1e293b;
-  --color-text-soft: #2f3b4e;
-  --color-text-light: #3c485b;
   --color-text-muted: #475569;
   --color-text-subtle: #4b5567;
   --color-text-faint: rgba(15, 23, 42, 0.62);
@@ -149,20 +114,11 @@
   /* Brand accent: the darker soft tone keeps contrast on light backgrounds */
   --color-accent-soft: #6b46c1;
 
-  /* Links, status */
-  --color-link: #2f4fc2;
-  --color-link-hover: #22399e;
+  /* Status */
   --color-success: #15803d;
   --color-error: #dc2626;
 
-  /* Decorative */
-  --color-grid-dot: rgba(8, 126, 126, 0.18);
-  --color-grid-line-h: rgba(79, 70, 229, 0.07);
-  --color-grid-line-v: rgba(29, 78, 216, 0.07);
-
   /* Shadows: tinted with navy instead of neutral grey */
-  --shadow-navbar: 0 2px 8px rgba(30, 41, 82, 0.1);
   --shadow-card: 0 8px 20px rgba(30, 41, 82, 0.1);
   --shadow-card-hover: 0 12px 28px rgba(30, 41, 82, 0.16);
-  --shadow-project-card-hover: 0 10px 25px rgba(30, 41, 82, 0.2);
 }

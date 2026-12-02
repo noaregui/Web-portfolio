@@ -24,9 +24,8 @@ body {
 }
 
 /*
- * Every element starts at normal weight and components set bold explicitly.
- * Note this also applies to <span>s inside bold headings (e.g. "My Background",
- * the name in the hero), which is part of the current look.
+ * Every element starts at normal weight and components set bold explicitly
+ * (this also applies to <span>s inside bold headings).
  */
 *,
 *::before,
@@ -41,7 +40,7 @@ a {
 
 /*
  * Shared by the Home sections (src/components/sections/): title with the
- * accent bar underneath, an optional lead paragraph, and the icon badge.
+ * accent bar underneath and an optional lead paragraph.
  */
 .section-title {
   font-family: var(--font-display);
@@ -69,24 +68,6 @@ a {
   font-size: 1.02rem;
   line-height: 1.7;
   color: var(--color-text-muted);
-}
-
-.icon-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border-radius: 13px;
-  color: var(--color-accent-soft);
-  background-color: color-mix(in srgb, var(--color-accent) 14%, transparent);
-  border: 1px solid color-mix(in srgb, var(--color-accent) 30%, transparent);
-}
-
-.icon-badge svg {
-  width: 24px;
-  height: 24px;
 }
 
 /*

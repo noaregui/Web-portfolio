@@ -1,6 +1,6 @@
 /*
- * Base reset. Reproduces the global styles the site relied on when Vuetify
- * (which bundles ress.css) was installed, so removing it keeps the same look.
+ * Base reset: border-box sizing, no default margins/paddings and form
+ * controls that inherit the page font.
  */
 
 html {
