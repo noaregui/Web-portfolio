@@ -11,104 +11,85 @@ export default {
     en: {
       title: 'Cloud Native Admin – Frontend',
       card: {
-        name: 'Frontend migration using Vue.js and Nuxt.js',
-        summary:
-          'Rebuild of the internal admin frontend with Vue.js and Nuxt.js to speed up daily work.',
+        name: 'Internal application frontend with Vue.js and Nuxt.js',
+        summary: 'Rebuild of an internal management application frontend with Vue.js and Nuxt.js.',
       },
       flow: [
         { title: 'Redesign', text: 'A more visual and intuitive UI' },
         { title: 'Vue components', text: 'Modular, reusable pieces' },
         { title: 'Nuxt pages', text: 'One page per module' },
         { title: 'API integration', text: 'Real-time data with Axios' },
-        { title: 'Daily work', text: 'Faster tasks for the office team' },
+        { title: 'Daily work', text: 'Faster tasks for the team' },
       ],
       sections: [
         {
-          heading: 'What is Cloud-native Admin?',
+          heading: 'What is it?',
           content: [
-            'Cloud-native Admin Frontend is an **end-to-end software suite for total office productivity**, designed to provide an intuitive and scalable interface for managing properties, tenants, landlords, financials, and maintenance requests.',
-            'The frontend was rebuilt using **Vue.js and Nuxt.js**, focusing on creating a **visual, interactive, and highly functional user experience**. With the new design, staff can perform tasks faster, access data in real time, and manage all aspects of property administration more efficiently.',
-            'Key highlights:',
+            'The new frontend of an internal management application, rebuilt with **Vue.js and Nuxt.js** as part of the migration of the whole system. It is the tool the team uses every day to work with records, contracts, contacts, financial data and incident tracking.',
+            'The redesign makes the interface **more visual and easier to use**, with up-to-date data from the backend in every module.',
             [
-              'Modern and scalable frontend architecture',
-              'Improved visual design and user experience',
-              'Streamlined workflows for total office productivity',
-              'Real-time access to data across all modules',
+              'Modern, scalable frontend architecture',
+              'Redesigned interface and user experience',
+              'Up-to-date data in every module',
             ],
           ],
         },
         {
           heading: 'Development',
           content: [
-            'In this project, I focused on rebuilding the frontend of the internal admin system as part of the migration. I implemented scalable Vue.js components and Nuxt.js pages to create modular and maintainable code. The interface was redesigned to be more visual, intuitive, and functional, improving navigation and overall usability.',
             [
-              'Optimized for real-time data updates from the backend APIs, ensuring staff always have access to the latest information.',
-              'Applied modern styling practices for a clean, consistent, and professional look across the application.',
-              'Ensured end-to-end functionality for property management, tenant and landlord workflows, financial data, and incident tracking, making daily operations more efficient.',
-            ],
-            'Key features implemented:',
-            [
-              'Scalable Vue.js and Nuxt.js architecture',
-              'Improved UI/UX for better productivity and usability',
-              'Interactive, real-time data handling',
-              'Seamless integration with backend APIs',
-              'Modular and maintainable code structure',
+              'Rebuild of the frontend with **reusable Vue.js components** and one **Nuxt.js page per module**',
+              'Interface redesign focused on navigation and usability',
+              'Integration with the new backend **REST APIs** through Axios, with real-time data',
+              'Complete workflows for records, contracts, financial data and incidents',
+              'Modular, maintainable code',
             ],
           ],
         },
       ],
-      technologies: ['Vue.js', 'Nuxt.js', 'Axios', 'Custom-made REST APIs'],
+      technologies: ['Vue.js', 'Nuxt.js', 'Axios', 'REST APIs'],
     },
     es: {
       title: 'Cloud Native Admin – Frontend',
       card: {
-        name: 'Migración del frontend con Vue.js y Nuxt.js',
+        name: 'Frontend de aplicación interna con Vue.js y Nuxt.js',
         summary:
-          'Reconstrucción del frontend de administración interna con Vue.js y Nuxt.js para agilizar el trabajo diario.',
+          'Reconstrucción del frontend de una aplicación interna de gestión con Vue.js y Nuxt.js.',
       },
       flow: [
         { title: 'Rediseño', text: 'Interfaz más visual e intuitiva' },
         { title: 'Componentes Vue', text: 'Piezas modulares y reutilizables' },
         { title: 'Páginas Nuxt', text: 'Una página por módulo' },
         { title: 'Integración con la API', text: 'Datos en tiempo real con Axios' },
-        { title: 'Trabajo diario', text: 'Tareas más rápidas para la oficina' },
+        { title: 'Trabajo diario', text: 'Tareas más rápidas para el equipo' },
       ],
       sections: [
         {
-          heading: '¿Qué es Cloud-native Admin?',
+          heading: '¿Qué es?',
           content: [
-            'Cloud-native Admin Frontend es una **suite de software integral para la productividad de toda la oficina**, diseñada para ofrecer una interfaz intuitiva y escalable con la que gestionar inmuebles, inquilinos, propietarios, finanzas y solicitudes de mantenimiento.',
-            'El frontend se reconstruyó con **Vue.js y Nuxt.js**, con el objetivo de crear una **experiencia de usuario visual, interactiva y muy funcional**. Con el nuevo diseño, el equipo realiza las tareas más rápido, accede a los datos en tiempo real y gestiona todos los aspectos de la administración de inmuebles de forma más eficiente.',
-            'Aspectos destacados:',
+            'El nuevo frontend de una aplicación interna de gestión, reconstruido con **Vue.js y Nuxt.js** como parte de la migración de todo el sistema. Es la herramienta con la que el equipo trabaja a diario con registros, contratos, contactos, datos financieros y seguimiento de incidencias.',
+            'El rediseño hace la interfaz **más visual y fácil de usar**, con los datos del backend actualizados en todos los módulos.',
             [
               'Arquitectura frontend moderna y escalable',
-              'Diseño visual y experiencia de usuario mejorados',
-              'Flujos de trabajo simplificados para la productividad de toda la oficina',
-              'Acceso a los datos en tiempo real en todos los módulos',
+              'Interfaz y experiencia de usuario rediseñadas',
+              'Datos actualizados en todos los módulos',
             ],
           ],
         },
         {
           heading: 'Desarrollo',
           content: [
-            'En este proyecto me centré en reconstruir el frontend del sistema interno de administración como parte de la migración. Implementé componentes de Vue.js y páginas de Nuxt.js escalables para conseguir un código modular y fácil de mantener. La interfaz se rediseñó para ser más visual, intuitiva y funcional, mejorando la navegación y la usabilidad en general.',
             [
-              'Optimizado para recibir en tiempo real los datos de las APIs del backend, de modo que el equipo siempre tiene la información más reciente.',
-              'Buenas prácticas de estilo modernas para un aspecto limpio, coherente y profesional en toda la aplicación.',
-              'Funcionamiento completo de la gestión de inmuebles, los flujos de inquilinos y propietarios, los datos financieros y el seguimiento de incidencias, haciendo más eficiente el trabajo diario.',
-            ],
-            'Funcionalidades principales:',
-            [
-              'Arquitectura escalable con Vue.js y Nuxt.js',
-              'UI/UX mejorada para ganar productividad y usabilidad',
-              'Gestión de datos interactiva y en tiempo real',
-              'Integración fluida con las APIs del backend',
+              'Reconstrucción del frontend con **componentes reutilizables de Vue.js** y una **página de Nuxt.js por módulo**',
+              'Rediseño de la interfaz centrado en la navegación y la usabilidad',
+              'Integración con las **APIs REST** del nuevo backend mediante Axios, con datos en tiempo real',
+              'Flujos completos de registros, contratos, datos financieros e incidencias',
               'Código modular y fácil de mantener',
             ],
           ],
         },
       ],
-      technologies: ['Vue.js', 'Nuxt.js', 'Axios', 'APIs REST a medida'],
+      technologies: ['Vue.js', 'Nuxt.js', 'Axios', 'APIs REST'],
     },
     eu: {
       title: 'Cloud Native Admin – Frontenda',
@@ -126,7 +107,7 @@ export default {
       ],
       sections: [
         {
-          heading: 'Zer da Cloud-native Admin?',
+          heading: 'Zer da?',
           content: [
             'Cloud-native Admin Frontend **bulego osoaren produktibitaterako software-multzo integral** bat da, higiezinak, maizterrak, jabeak, finantzak eta mantentze-eskaerak kudeatzeko interfaze intuitibo eta eskalagarria eskaintzeko diseinatua.',
             'Frontenda **Vue.js eta Nuxt.js** erabiliz berreraiki zen, **erabiltzaile-esperientzia bisual, interaktibo eta oso funtzional** bat sortzeko helburuarekin. Diseinu berriari esker, taldeak zereginak azkarrago egiten ditu, datuak denbora errealean ikusten ditu eta higiezinen administrazioaren alderdi guztiak modu eraginkorragoan kudeatzen ditu.',

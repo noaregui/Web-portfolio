@@ -9,9 +9,9 @@ export default {
   flowIcons: ['calendar', 'database', 'message', 'check', 'link'],
   content: {
     en: {
-      title: 'Botpress – AI Agent Automated Conversations',
+      title: 'AI-Powered Client Feedback over WhatsApp',
       card: {
-        name: 'Chatbot',
+        name: 'Client feedback over WhatsApp',
         summary: 'AI agent on WhatsApp that collects personalised feedback after each visit.',
       },
       flow: [
@@ -23,46 +23,45 @@ export default {
       ],
       sections: [
         {
-          heading: 'What is BotPress?',
+          heading: 'What is it?',
           content: [
-            'Botpress is an **AI-powered conversational platform** that enables the creation of intelligent, stateful chatbots using **large language models (LLMs)**. It allows businesses to design flexible conversational workflows, integrate external systems, and deploy conversations across channels like WhatsApp.',
+            'A WhatsApp chatbot that collects **client feedback after each property visit**. It holds a natural conversation, adapts its questions to each client’s context and stores the answers in a structured way in the internal systems. It is built with Botpress and **large language models (LLMs)**.',
             [
               'Automated post-visit feedback via WhatsApp',
               'AI-driven, context-aware conversational flows',
               'Structured data collection and persistence',
-              'Seamless integration with internal systems',
+              'Integration with internal systems',
             ],
           ],
         },
         {
           heading: 'Development',
           content: [
-            'This solution connected Botpress with the **WhatsApp Business API** and a custom internal backend to collect and store feedback. The conversational flow was triggered automatically after each visit.',
-            'By accessing internal database records beforehand, the bot personalized each conversation using existing client data, guiding users through a **dynamic feedback flow** based on context and responses.',
+            'The solution connects Botpress with the **WhatsApp Business API** and a custom internal backend to collect and store feedback. The conversational flow starts automatically after each visit.',
+            'By accessing internal database records beforehand, the bot personalizes each conversation using existing client data and guides users through a **dynamic feedback flow** based on context and responses.',
             [
-              'Adapt questions based on previous answers and stored context',
-              'Maintain conversational state across interactions',
-              'Collect structured feedback and validate user inputs',
-              'Sync data with internal systems using custom-made REST APIs and webhooks',
-              'Deliver a natural, user-friendly experience directly in WhatsApp',
+              'Adapts questions based on previous answers and stored context',
+              'Keeps conversational state across interactions',
+              'Collects structured feedback and validates answers',
+              'Syncs data with internal systems through REST APIs and webhooks',
+              'Natural conversation directly in WhatsApp',
             ],
           ],
         },
       ],
       technologies: [
-        'Botpress (AI conversational agent)',
+        'Botpress',
         'WhatsApp Business API',
-        'Custom-made Webhooks',
+        'Webhooks',
         'Node.js',
         'TypeScript',
-        'Custom-made REST APIs',
-        'Authentication Tokens',
+        'REST APIs',
       ],
     },
     es: {
-      title: 'Botpress – Conversaciones automatizadas con agentes de IA',
+      title: 'Valoraciones de clientes por WhatsApp con IA',
       card: {
-        name: 'Chatbot',
+        name: 'Valoraciones de clientes por WhatsApp',
         summary:
           'Agente de IA en WhatsApp que recoge valoraciones personalizadas tras cada visita.',
       },
@@ -75,40 +74,39 @@ export default {
       ],
       sections: [
         {
-          heading: '¿Qué es Botpress?',
+          heading: '¿Qué es?',
           content: [
-            'Botpress es una **plataforma conversacional con IA** que permite crear chatbots inteligentes y con memoria de contexto usando **modelos de lenguaje de gran tamaño (LLM)**. Permite a las empresas diseñar flujos conversacionales flexibles, integrar sistemas externos y desplegar conversaciones en canales como WhatsApp.',
+            'Un chatbot de WhatsApp que recoge la **valoración de los clientes después de cada visita** a un inmueble. Mantiene una conversación natural, adapta las preguntas al contexto de cada cliente y guarda las respuestas de forma estructurada en los sistemas internos. Está construido con Botpress y **modelos de lenguaje (LLM)**.',
             [
               'Valoraciones automáticas tras cada visita por WhatsApp',
               'Flujos conversacionales con IA que tienen en cuenta el contexto',
               'Recogida y almacenamiento de datos estructurados',
-              'Integración fluida con los sistemas internos',
+              'Integración con los sistemas internos',
             ],
           ],
         },
         {
           heading: 'Desarrollo',
           content: [
-            'Esta solución conectaba Botpress con la **API de WhatsApp Business** y un backend interno propio para recoger y guardar las valoraciones. El flujo conversacional se iniciaba automáticamente después de cada visita.',
-            'Consultando antes los registros de la base de datos interna, el bot personalizaba cada conversación con los datos del cliente y lo guiaba por un **flujo de valoración dinámico** según el contexto y sus respuestas.',
+            'La solución conecta Botpress con la **API de WhatsApp Business** y un backend interno propio para recoger y guardar las valoraciones. El flujo conversacional se inicia automáticamente después de cada visita.',
+            'Consultando antes los registros de la base de datos interna, el bot personaliza cada conversación con los datos del cliente y lo guía por un **flujo de valoración dinámico** según el contexto y sus respuestas.',
             [
               'Adapta las preguntas según las respuestas anteriores y el contexto guardado',
               'Mantiene el estado de la conversación entre interacciones',
               'Recoge valoraciones estructuradas y valida las respuestas',
-              'Sincroniza los datos con los sistemas internos mediante APIs REST y webhooks a medida',
-              'Ofrece una experiencia natural y sencilla directamente en WhatsApp',
+              'Sincroniza los datos con los sistemas internos mediante APIs REST y webhooks',
+              'Conversación natural directamente en WhatsApp',
             ],
           ],
         },
       ],
       technologies: [
-        'Botpress (agente conversacional con IA)',
+        'Botpress',
         'API de WhatsApp Business',
-        'Webhooks a medida',
+        'Webhooks',
         'Node.js',
         'TypeScript',
-        'APIs REST a medida',
-        'Tokens de autenticación',
+        'APIs REST',
       ],
     },
     eu: {
@@ -127,7 +125,7 @@ export default {
       ],
       sections: [
         {
-          heading: 'Zer da Botpress?',
+          heading: 'Zer da?',
           content: [
             'Botpress **AA bidezko plataforma konbertsazional** bat da, txatbot adimendunak eta testuingurua gogoratzen dutenak sortzeko aukera ematen duena, **hizkuntza-eredu handiak (LLM)** erabiliz. Enpresei elkarrizketa-fluxu malguak diseinatzeko, kanpoko sistemak integratzeko eta WhatsApp bezalako kanaletan elkarrizketak zabaltzeko aukera ematen die.',
             [

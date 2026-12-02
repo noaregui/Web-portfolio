@@ -1,25 +1,18 @@
 <template>
   <article class="project" :style="{ '--accent': project.accent }">
-    <!-- Header: colored block with the project's icon as a watermark -->
+    <!-- Header: block tinted with the project's color -->
     <header class="header">
-      <RouterLink :to="{ name: 'projects' }" class="back">
+      <RouterLink :to="{ name: 'home', hash: '#projects' }" class="back">
         <span aria-hidden="true">←</span> {{ t('project.back') }}
       </RouterLink>
       <div class="hero">
-        <ProjectIcon :name="project.icon" class="watermark" />
         <div class="header-top">
           <span class="icon"><ProjectIcon :name="project.icon" /></span>
           <span v-if="project.ai" class="badge">{{ t('projects.aiBadge') }}</span>
         </div>
         <h1 class="title">{{ project.title }}</h1>
         <p class="lead">{{ project.card.summary }}</p>
-        <p v-if="job" class="meta">
-          <strong>{{ job.company }}</strong>
-          <span aria-hidden="true">·</span>
-          <span>{{ job.role }}</span>
-          <span aria-hidden="true">·</span>
-          <span>{{ job.period }}</span>
-        </p>
+        <p v-if="job" class="meta">{{ job.role }}</p>
       </div>
     </header>
 
@@ -117,7 +110,7 @@ const route = useRoute()
 // The router guard guarantees the slug exists before this view renders.
 const project = computed(() => localizeProject(getProject(route.params.slug), locale.value))
 
-// Company and dates come from the About page's experience data
+// The role comes from the experience data (src/data/experience.js)
 const job = computed(() => {
   const entry = findJobForProject(project.value.slug)
   return entry ? localizeEntry(entry, locale.value) : null
@@ -128,7 +121,7 @@ const flow = computed(() =>
   (project.value.flow ?? []).map((step, i) => ({ ...step, icon: project.value.flowIcons[i] })),
 )
 
-// Previous / next in the Projects page order, wrapping around
+// Previous / next in the order of src/data/projects/index.js, wrapping around
 const index = computed(() => projects.findIndex((p) => p.slug === project.value.slug))
 const neighbour = (offset) =>
   localizeProject(
@@ -187,23 +180,15 @@ const projectRoute = (p) => ({ name: 'project', params: { slug: p.slug } })
       color-mix(in srgb, var(--accent) 30%, transparent),
       transparent 60%
     ),
+    radial-gradient(
+      circle at 0% 100%,
+      color-mix(in srgb, var(--accent) 12%, transparent),
+      transparent 50%
+    ),
     linear-gradient(135deg, var(--color-card-gradient-start), var(--color-card-gradient-end));
   outline: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
   outline-offset: -1px;
   box-shadow: var(--shadow-card);
-}
-
-.watermark {
-  position: absolute;
-  right: -30px;
-  bottom: -50px;
-  width: 300px;
-  height: 300px;
-  color: var(--accent);
-  opacity: 0.1;
-  transform: rotate(-12deg);
-  z-index: -1;
-  pointer-events: none;
 }
 
 .header-top {
@@ -257,16 +242,8 @@ const projectRoute = (p) => ({ name: 'project', params: { slug: p.slug } })
 }
 
 .meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
   font-size: 0.95rem;
   color: var(--color-text-muted);
-}
-
-.meta strong {
-  font-weight: 700;
-  color: var(--color-text-strong);
 }
 
 /* ===== How it works ===== */
@@ -636,21 +613,6 @@ const projectRoute = (p) => ({ name: 'project', params: { slug: p.slug } })
 
   .hero {
     padding: 1.75rem 1.4rem;
-  }
-
-  .watermark {
-    width: 200px;
-    height: 200px;
-  }
-
-  /* Company, role and dates on separate lines instead of a wrapped "a · b · c" */
-  .meta {
-    flex-direction: column;
-    gap: 0.1rem;
-  }
-
-  .meta span[aria-hidden='true'] {
-    display: none;
   }
 
   /* Long single words (e.g. Basque titles) must fit small phones */
