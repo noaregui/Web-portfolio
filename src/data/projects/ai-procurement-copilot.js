@@ -1,4 +1,4 @@
-// Work project at Omnios AI: described only, no code or screenshots can be shown.
+// Client work: described only, no code or screenshots can be shown.
 export default {
   slug: 'ai-procurement-copilot',
   featured: true,
@@ -46,8 +46,7 @@ export default {
         {
           heading: 'Development',
           content: [
-            'I worked across the whole product as part of a small team: the agent, the backend, the frontend and the cloud.',
-            'The agent uses **tool use** and **structured outputs** that drive the React/TypeScript interface directly, and its edits are merged with the user’s autosaves without overwriting either.',
+            'The agent uses **tool use** and **structured outputs** that drive the React interface directly, and its edits are merged with the user’s autosaves without overwriting either.',
             'Documents go through an ingestion pipeline (text extraction, chunking and embeddings) into a vector database that powers **RAG** and the search for similar examples.',
             [
               'Skill-based agent with Claude on AWS Bedrock',
@@ -82,7 +81,7 @@ export default {
       card: {
         name: 'Copiloto de contratación pública con IA',
         summary:
-          'Gestión integral de licitaciones y redacción automatizada de expedientes mediante un agente de IA y un motor de reglas legales.',
+          'Ayuda a los equipos a gestionar licitaciones públicas y redactar sus documentos con un agente de IA y un motor de reglas legales.',
         highlights: [
           'Agente con tool use contextualizado en el documento activo',
           'Procedimientos validados por un motor de reglas legales',
@@ -117,8 +116,7 @@ export default {
         {
           heading: 'Desarrollo',
           content: [
-            'He trabajado en todo el producto como parte de un equipo pequeño: el agente, el backend, el frontend y el cloud.',
-            'El agente usa **tool use** y **salidas estructuradas** que alimentan directamente la interfaz en React/TypeScript, y sus cambios se combinan con el autoguardado del usuario sin que ninguno sobrescriba al otro.',
+            'El agente usa **tool use** y **salidas estructuradas** que alimentan directamente la interfaz en React, y sus cambios se combinan con el autoguardado del usuario sin que ninguno sobrescriba al otro.',
             'Los documentos pasan por un pipeline de ingesta (extracción de texto, troceado y embeddings) hasta una base de datos vectorial que alimenta el **RAG** y la búsqueda de ejemplos similares.',
             [
               'Agente basado en skills con Claude en AWS Bedrock',

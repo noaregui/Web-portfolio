@@ -9,9 +9,9 @@ export default {
   flowIcons: ['database', 'link', 'sparkles', 'send', 'globe'],
   content: {
     en: {
-      title: 'ChatGPT – AI Content Automation for Real Estate',
+      title: 'AI-Generated Property Listings',
       card: {
-        name: 'Automatic ads generation',
+        name: 'Automatic listing generation',
         summary:
           'Generates property listings with ChatGPT and publishes them on real estate portals automatically.',
       },
@@ -24,9 +24,9 @@ export default {
       ],
       sections: [
         {
-          heading: 'What is ChatGPT Content Automation?',
+          heading: 'What is it?',
           content: [
-            'ChatGPT is an AI language model developed by OpenAI that can understand and generate human-like text based on the inputs it receives. Using the ChatGPT API, developers can integrate **AI-powered conversational** and content generation capabilities into their applications, enabling automation, natural language understanding, and high-quality text creation.',
+            'Content automation means **generating and publishing text without manual writing**, starting from structured data. Here, the data of each property becomes a **professional listing ready to publish** on real estate portals, with a consistent tone and structure. The text is generated with the ChatGPT API, although the same approach works with any other language model.',
             [
               'AI-powered content generation',
               'Understands structured inputs and generates human-like text',
@@ -38,33 +38,32 @@ export default {
           heading: 'Development',
           content: [
             'This project integrates Pipedrive, ChatGPT API, and Witei to automate the full workflow of creating and publishing property listings.',
-            'When a commercial enters or updates a deal in **Pipedrive**, the system retrieves all relevant property information (location, price, features, characteristics) via the Pipedrive API.',
+            'When a salesperson creates or updates a deal in **Pipedrive**, the system retrieves all relevant property information (location, price, features, characteristics) via the Pipedrive API.',
             'This data is sent to the **ChatGPT API** along with predefined prompts and guidelines. ChatGPT generates optimized property descriptions that are professional, SEO-friendly, and ready for publication.',
             'The generated content is then sent automatically to **Witei**, a real estate management platform that distributes listings to multiple portals like Idealista, Fotocasa, and others. The system ensures that listings are published automatically without any manual intervention.',
-            'Key features implemented:',
+            'Key features:',
             [
               'AI-generated content based on structured property data',
               'Full integration of Pipedrive, ChatGPT API, and Witei',
               'Automated publishing across multiple portals',
-              'Eliminates manual content creation and human errors',
+              'No need to write each listing by hand',
               'Maintains consistent tone, style, and structure',
             ],
           ],
         },
       ],
       technologies: [
-        'OpenAI ChatGPT API',
+        'OpenAI API (ChatGPT)',
         'Pipedrive CRM API',
         'Witei API',
-        'Custom-made Webhooks',
+        'Webhooks',
         'Node.js',
-        'JavaScript (ES6+)',
-        'Custom-made REST APIs',
-        'Authentication Tokens',
+        'JavaScript',
+        'REST APIs',
       ],
     },
     es: {
-      title: 'ChatGPT – Automatización de contenido con IA para inmobiliarias',
+      title: 'Generación de anuncios inmobiliarios con IA',
       card: {
         name: 'Generación automática de anuncios',
         summary:
@@ -79,9 +78,9 @@ export default {
       ],
       sections: [
         {
-          heading: '¿Qué es la automatización de contenido con ChatGPT?',
+          heading: '¿Qué es?',
           content: [
-            'ChatGPT es un modelo de lenguaje de IA desarrollado por OpenAI que entiende y genera texto similar al humano a partir de la información que recibe. Con la API de ChatGPT, se pueden integrar en las aplicaciones capacidades **conversacionales con IA** y de generación de contenido, lo que permite automatizar tareas, entender el lenguaje natural y crear textos de gran calidad.',
+            'La automatización de contenido consiste en **generar y publicar textos sin redacción manual** a partir de datos estructurados. En este proyecto, los datos de cada inmueble se convierten automáticamente en un **anuncio profesional y listo para publicar** en los portales inmobiliarios, con un tono y una estructura coherentes. Los textos se generan con la API de ChatGPT, aunque el mismo enfoque sirve con cualquier otro modelo de lenguaje.',
             [
               'Generación de contenido con IA',
               'Entiende datos estructurados y genera texto natural',
@@ -101,21 +100,20 @@ export default {
               'Contenido generado con IA a partir de datos estructurados del inmueble',
               'Integración completa de Pipedrive, la API de ChatGPT y Witei',
               'Publicación automática en varios portales',
-              'Elimina la redacción manual y los errores humanos',
+              'Evita redactar cada anuncio a mano',
               'Mantiene un tono, un estilo y una estructura coherentes',
             ],
           ],
         },
       ],
       technologies: [
-        'API de ChatGPT de OpenAI',
+        'API de OpenAI (ChatGPT)',
         'API del CRM Pipedrive',
         'API de Witei',
-        'Webhooks a medida',
+        'Webhooks',
         'Node.js',
-        'JavaScript (ES6+)',
-        'APIs REST a medida',
-        'Tokens de autenticación',
+        'JavaScript',
+        'APIs REST',
       ],
     },
     eu: {
@@ -137,7 +135,7 @@ export default {
       ],
       sections: [
         {
-          heading: 'Zer da ChatGPT bidezko eduki-automatizazioa?',
+          heading: 'Zer da?',
           content: [
             'ChatGPT OpenAIk garatutako AA hizkuntza-eredu bat da, jasotzen duen informazioan oinarrituta gizakiaren antzeko testua ulertu eta sortzeko gai dena. ChatGPTren APIari esker, aplikazioetan **AA bidezko gaitasun konbertsazionalak** eta eduki-sorkuntza integra daitezke, zereginak automatizatzeko, hizkuntza naturala ulertzeko eta kalitate handiko testuak sortzeko.',
             [

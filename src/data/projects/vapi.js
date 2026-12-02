@@ -9,7 +9,7 @@ export default {
   flowIcons: ['phone', 'sparkles', 'database', 'calendar', 'document'],
   content: {
     en: {
-      title: 'VAPI – AI Voice Assistant',
+      title: 'AI Voice Assistant for Phone Calls',
       card: {
         name: 'AI Voice Assistant',
         summary:
@@ -24,33 +24,33 @@ export default {
       ],
       sections: [
         {
-          heading: 'What is VAPI?',
+          heading: 'What is it?',
           content: [
-            'VAPI is an AI-powered voice assistant designed to **automate phone call handling** and streamline customer interactions. It allows a virtual assistant to answer calls, understand caller intent, and interact naturally in **real time**, significantly reducing the need for manual intervention. This makes day-to-day operations smoother and ensures a more responsive experience for clients.',
+            'An AI voice assistant that **answers the phone calls** of a real estate agency. It understands what the caller needs, checks the available properties and **books visits in real time**, without the sales team having to step in. It runs on VAPI, a platform for voice agents.',
             [
-              'Handles incoming calls automatically',
-              'Recognizes user intent using AI',
-              'Provides accurate information instantly',
+              'Answers incoming calls automatically',
+              'Identifies what the caller needs',
+              'Gives property and availability information during the call',
             ],
           ],
         },
         {
           heading: 'Development',
           content: [
-            'In this project, I implemented VAPI to handle incoming calls from potential property clients. The assistant was capable of **querying the internal database in real time** to locate properties and check availability for visits.',
-            'It could also schedule appointments automatically, log caller information and responses in the database, and **integrate with internal sales applications** to streamline operations.',
+            'Implementation of VAPI to handle incoming calls from potential property clients. The assistant **queries the internal database in real time** to locate properties and check availability for visits.',
+            'It also schedules appointments automatically, logs caller information and responses in the database, and **integrates with internal sales applications** to streamline operations.',
             [
-              'Answered incoming calls efficiently',
-              'Maintained accurate records of client interactions',
-              'Reduced manual workload and increased efficiency',
+              'Real-time queries to the property database during the call',
+              'Automatic visit booking',
+              'Call data and answers logged for the sales team',
             ],
           ],
         },
       ],
-      technologies: ['Node.js', 'JavaScript (ES6+)', 'React', 'Custom-made REST APIs', 'VAPI AI'],
+      technologies: ['Node.js', 'JavaScript', 'React', 'REST APIs', 'VAPI'],
     },
     es: {
-      title: 'VAPI – Asistente de voz con IA',
+      title: 'Asistente de voz con IA para atención telefónica',
       card: {
         name: 'Asistente de voz con IA',
         summary:
@@ -65,30 +65,30 @@ export default {
       ],
       sections: [
         {
-          heading: '¿Qué es VAPI?',
+          heading: '¿Qué es?',
           content: [
-            'VAPI es un asistente de voz con inteligencia artificial diseñado para **automatizar la gestión de llamadas** y agilizar la atención a clientes. Permite que un asistente virtual responda llamadas, entienda la intención de quien llama e interactúe de forma natural en **tiempo real**, reduciendo mucho la necesidad de intervención manual. Así, el día a día es más fluido y los clientes reciben una atención más ágil.',
+            'Un asistente de voz con inteligencia artificial que **atiende las llamadas** de una inmobiliaria. Entiende qué necesita quien llama, consulta los inmuebles disponibles y **agenda visitas en tiempo real**, sin que tenga que intervenir el equipo comercial. Funciona sobre VAPI, una plataforma de agentes de voz.',
             [
               'Atiende las llamadas entrantes automáticamente',
-              'Reconoce la intención del usuario con IA',
-              'Ofrece información precisa al instante',
+              'Identifica qué necesita quien llama',
+              'Informa de inmuebles y disponibilidad durante la llamada',
             ],
           ],
         },
         {
           heading: 'Desarrollo',
           content: [
-            'En este proyecto implementé VAPI para atender las llamadas de posibles clientes interesados en inmuebles. El asistente podía **consultar la base de datos interna en tiempo real** para localizar inmuebles y comprobar la disponibilidad para visitas.',
-            'También podía agendar citas automáticamente, registrar los datos y respuestas de cada llamada en la base de datos e **integrarse con las aplicaciones internas de ventas** para agilizar el trabajo.',
+            'Implementación de VAPI para atender las llamadas de posibles clientes interesados en inmuebles. El asistente **consulta la base de datos interna en tiempo real** para localizar inmuebles y comprobar la disponibilidad para visitas.',
+            'También agenda citas automáticamente, registra los datos y respuestas de cada llamada en la base de datos y se **integra con las aplicaciones internas de ventas** para agilizar el trabajo.',
             [
-              'Respondía las llamadas entrantes de forma eficiente',
-              'Mantenía un registro preciso de las interacciones con clientes',
-              'Reducía el trabajo manual y aumentaba la eficiencia',
+              'Consultas en tiempo real a la base de datos de inmuebles durante la llamada',
+              'Reserva automática de visitas',
+              'Registro de los datos y respuestas de cada llamada para el equipo comercial',
             ],
           ],
         },
       ],
-      technologies: ['Node.js', 'JavaScript (ES6+)', 'React', 'APIs REST a medida', 'VAPI AI'],
+      technologies: ['Node.js', 'JavaScript', 'React', 'APIs REST', 'VAPI'],
     },
     eu: {
       title: 'VAPI – AA bidezko ahots-laguntzailea',
@@ -106,7 +106,7 @@ export default {
       ],
       sections: [
         {
-          heading: 'Zer da VAPI?',
+          heading: 'Zer da?',
           content: [
             'VAPI adimen artifizialean oinarritutako ahots-laguntzaile bat da, **telefono-deien kudeaketa automatizatzeko** eta bezeroekiko harremana errazteko diseinatua. Laguntzaile birtual batek deiak erantzun, deitzailearen asmoa ulertu eta modu naturalean jardun dezake **denbora errealean**, eskuzko esku-hartzearen beharra nabarmen murriztuz. Horri esker, eguneroko lana arinagoa da eta bezeroek arreta azkarragoa jasotzen dute.',
             [
@@ -119,7 +119,7 @@ export default {
         {
           heading: 'Garapena',
           content: [
-            'Proiektu honetan, VAPI inplementatu nuen etxebizitzetan interesa zuten bezero potentzialen deiak kudeatzeko. Laguntzaileak **barne-datu basea denbora errealean kontsulta** zezakeen, etxebizitzak aurkitzeko eta bisitetarako erabilgarritasuna egiaztatzeko.',
+            'VAPIren inplementazioa, etxebizitzetan interesa zuten bezero potentzialen deiak kudeatzeko. Laguntzaileak **barne-datu basea denbora errealean kontsulta** zezakeen, etxebizitzak aurkitzeko eta bisitetarako erabilgarritasuna egiaztatzeko.',
             'Gainera, hitzorduak automatikoki antola zitzakeen, deitzaileen datuak eta erantzunak datu-basean erregistratu, eta **barne-salmenta aplikazioekin integratu** lana errazteko.',
             [
               'Sarrerako deiei modu eraginkorrean erantzuten zien',

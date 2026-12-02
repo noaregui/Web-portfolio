@@ -11,9 +11,9 @@ export default {
     en: {
       title: 'Cloud Native Admin – Backend',
       card: {
-        name: 'Backend migration from MySQL to MongoDB',
+        name: 'Internal application migration from MySQL to MongoDB',
         summary:
-          'Migration of an internal property-management backend from MySQL to MongoDB, containerised with Docker.',
+          'Migration of an internal application database from MySQL to MongoDB, with the backend in Docker containers.',
       },
       flow: [
         { title: 'MySQL', text: 'Legacy relational data' },
@@ -24,43 +24,37 @@ export default {
       ],
       sections: [
         {
-          heading: 'What is Cloud-native Admin?',
+          heading: 'What is it?',
           content: [
-            'Cloud-native Admin is a modern backend system designed to manage all aspects of the internal property management application. It centralizes financial records, rental agreements, tenant and landlord data, and maintenance requests.',
-            'The migration to a cloud-native architecture using Node.js and Docker improves scalability, ensures real-time data handling, and provides a more reliable foundation for future features.',
-            'Key highlights:',
+            'The migration of an internal management application from a relational MySQL database to **MongoDB**, together with a new **cloud-native backend in Node.js and Docker**. The application centralises the company’s operational data: records, contracts, contacts and incident tracking.',
+            'The new architecture improves scalability, works with data in real time and gives a more reliable foundation for future features.',
             [
-              'Centralized management of properties, tenants, and landlords',
-              'Real-time financial data tracking',
-              'Automated handling of maintenance requests and incidents',
+              'Centralised management of the application data',
+              'Real-time access to records and financial data',
+              'Automated handling of requests and incidents',
             ],
           ],
         },
         {
           heading: 'Development',
           content: [
-            'This project involved migrating the internal system from MySQL to MongoDB while redesigning the backend as a **cloud-native application using Docker and Node.js**.',
-            'The system manages all property-related data including financial records, rental agreements, tenants, landlords, and maintenance requests. The migration ensured data integrity while enabling new functionalities and real-time data handling.',
-            'The new backend exposes **custom-made REST APIs** that allow the frontend and other internal services to interact seamlessly with the database. Docker containers were used to package the application, providing scalability, easier deployment, and a consistent development environment.',
-            'Key features implemented:',
             [
-              'Complete migration from MySQL to MongoDB',
-              'Custom REST APIs for internal application functionality',
-              'Containerized backend using Docker for deployment and scalability',
-              'Optimized data models and workflow logic for improved efficiency',
-              'Real-time management of tenants, properties, and incidents',
+              'Complete migration from MySQL to MongoDB, with redesigned data models and data integrity preserved',
+              '**Custom REST APIs** in Node.js for the frontend and other internal services',
+              'Backend packaged in **Docker containers** for scalability, simpler deployments and a consistent development environment',
+              'Optimised workflow logic for improved efficiency',
             ],
           ],
         },
       ],
-      technologies: ['Node.js', 'Docker', 'MongoDB', 'MySQL', 'Custom-made REST APIs', 'Vue.js'],
+      technologies: ['Node.js', 'Docker', 'MongoDB', 'MySQL', 'REST APIs'],
     },
     es: {
       title: 'Cloud Native Admin – Backend',
       card: {
-        name: 'Migración del backend de MySQL a MongoDB',
+        name: 'Migración de aplicación interna de MySQL a MongoDB',
         summary:
-          'Migración del backend interno de gestión inmobiliaria de MySQL a MongoDB, en contenedores Docker.',
+          'Migración de la base de datos de una aplicación interna de MySQL a MongoDB, con el backend en contenedores Docker.',
       },
       flow: [
         { title: 'MySQL', text: 'Datos relacionales heredados' },
@@ -71,36 +65,30 @@ export default {
       ],
       sections: [
         {
-          heading: '¿Qué es Cloud-native Admin?',
+          heading: '¿Qué es?',
           content: [
-            'Cloud-native Admin es un sistema backend moderno diseñado para gestionar todos los aspectos de la aplicación interna de administración de inmuebles. Centraliza los registros financieros, los contratos de alquiler, los datos de inquilinos y propietarios y las solicitudes de mantenimiento.',
-            'La migración a una arquitectura cloud-native con Node.js y Docker mejora la escalabilidad, permite trabajar con datos en tiempo real y ofrece una base más fiable para futuras funcionalidades.',
-            'Aspectos destacados:',
+            'La migración de una aplicación interna de gestión desde una base de datos relacional MySQL a **MongoDB**, junto con un nuevo **backend cloud-native en Node.js y Docker**. La aplicación centraliza los datos operativos de la empresa: registros, contratos, contactos y seguimiento de incidencias.',
+            'La nueva arquitectura mejora la escalabilidad, permite trabajar con datos en tiempo real y ofrece una base más fiable para futuras funcionalidades.',
             [
-              'Gestión centralizada de inmuebles, inquilinos y propietarios',
-              'Seguimiento de datos financieros en tiempo real',
-              'Gestión automatizada de solicitudes de mantenimiento e incidencias',
+              'Gestión centralizada de los datos de la aplicación',
+              'Acceso en tiempo real a registros y datos financieros',
+              'Gestión automatizada de solicitudes e incidencias',
             ],
           ],
         },
         {
           heading: 'Desarrollo',
           content: [
-            'Este proyecto consistió en migrar el sistema interno de MySQL a MongoDB y, a la vez, rediseñar el backend como una **aplicación cloud-native con Docker y Node.js**.',
-            'El sistema gestiona todos los datos relacionados con los inmuebles: registros financieros, contratos de alquiler, inquilinos, propietarios y solicitudes de mantenimiento. La migración garantizó la integridad de los datos y permitió añadir nuevas funcionalidades y trabajar en tiempo real.',
-            'El nuevo backend expone **APIs REST a medida** que permiten al frontend y a otros servicios internos comunicarse con la base de datos sin fricciones. La aplicación se empaquetó en contenedores Docker, lo que aporta escalabilidad, despliegues más sencillos y un entorno de desarrollo homogéneo.',
-            'Funcionalidades principales:',
             [
-              'Migración completa de MySQL a MongoDB',
-              'APIs REST a medida para las funcionalidades de la aplicación interna',
-              'Backend en contenedores Docker para el despliegue y la escalabilidad',
-              'Modelos de datos y lógica de flujos optimizados para ganar eficiencia',
-              'Gestión en tiempo real de inquilinos, inmuebles e incidencias',
+              'Migración completa de MySQL a MongoDB, con modelos de datos rediseñados y la integridad de los datos garantizada',
+              '**APIs REST a medida** en Node.js para el frontend y otros servicios internos',
+              'Backend empaquetado en **contenedores Docker** para ganar escalabilidad, simplificar los despliegues y tener un entorno de desarrollo homogéneo',
+              'Lógica de flujos optimizada para ganar eficiencia',
             ],
           ],
         },
       ],
-      technologies: ['Node.js', 'Docker', 'MongoDB', 'MySQL', 'APIs REST a medida', 'Vue.js'],
+      technologies: ['Node.js', 'Docker', 'MongoDB', 'MySQL', 'APIs REST'],
     },
     eu: {
       title: 'Cloud Native Admin – Backenda',
@@ -118,7 +106,7 @@ export default {
       ],
       sections: [
         {
-          heading: 'Zer da Cloud-native Admin?',
+          heading: 'Zer da?',
           content: [
             'Cloud-native Admin backend-sistema moderno bat da, higiezinak kudeatzeko barne-aplikazioaren alderdi guztiak kudeatzeko diseinatua. Erregistro finantzarioak, alokairu-kontratuak, maizter eta jabeen datuak eta mantentze-eskaerak zentralizatzen ditu.',
             'Node.js eta Docker erabiliz cloud-native arkitektura batera egindako migrazioak eskalagarritasuna hobetzen du, denbora errealeko datuekin lan egitea ahalbidetzen du eta etorkizuneko funtzionalitateetarako oinarri fidagarriagoa eskaintzen du.',
@@ -133,7 +121,7 @@ export default {
         {
           heading: 'Garapena',
           content: [
-            'Proiektu honetan barne-sistema MySQLtik MongoDBra migratu genuen, eta, aldi berean, backenda **Docker eta Node.js erabiliz cloud-native aplikazio gisa** birdiseinatu.',
+            'Proiektu honetan barne-sistema MySQLtik MongoDBra migratu zen, eta, aldi berean, backenda **Docker eta Node.js erabiliz cloud-native aplikazio gisa** birdiseinatu.',
             'Sistemak higiezinekin lotutako datu guztiak kudeatzen ditu: erregistro finantzarioak, alokairu-kontratuak, maizterrak, jabeak eta mantentze-eskaerak. Migrazioak datuen osotasuna bermatu zuen, eta funtzionalitate berriak eta denbora errealeko lana ahalbidetu zituen.',
             'Backend berriak **neurrira egindako REST APIak** eskaintzen ditu, frontendak eta beste barne-zerbitzu batzuek datu-basearekin arazorik gabe komunika daitezen. Aplikazioa Docker edukiontzietan paketatu zen, eskalagarritasuna, hedapen errazagoak eta garapen-ingurune homogeneoa lortzeko.',
             'Ezaugarri nagusiak:',
