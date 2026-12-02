@@ -1,71 +1,59 @@
-<div align="center">
-  <h1 align="center">✨ Web Developer Portfolio</h1>
-</div>
+# Ainhoa León · Portfolio
 
-<p>Welcome to my personal portfolio! Here you'll find a showcase of my projects, built mainly with **Vue, JavaScript, and React**, with examples of **Python, SQL, and API integrations**. The page is interactive, easy to explore, and a simple way to get in touch. Enjoy your visit!</p>
+Personal portfolio of a Full Stack Developer specialised in applied AI.
 
-<div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGZmOTZ4M2UyYnlqcmtyMHcwYTh4cHN4ZWc3ZTBmbTIxYWJ5aWRuciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3orieQHmkjxSiLGC08/giphy.gif" />
-  
-</div>
+**Live site:** https://noaregui.github.io/Web-portfolio/
 
----
+## What's inside
 
-## 💻 About This Portfolio
-This portfolio is a collection of my projects, showing what I build and how I approach web development. You'll find:  
+- **One-page Home** with sections for the kinds of project I build, my tech stack, selected projects and a contact form.
+- **Project pages** (`/projects/:slug`) written as short case studies, each with a "How it works" diagram.
+- **English and Spanish**, detected from the browser and switchable at any time.
+- Responsive layout, keyboard navigation and `prefers-reduced-motion` support for every animation.
 
-- Interactive web projects built with **Vue 3**  
-- Examples of **API integrations** (like ChatGPT, Pipedrive, Witei)  
-- Clean and responsive UI design  
-- Features implemented with **modern JavaScript and web tools**
+## Tech
 
----
+- [Vue 3](https://vuejs.org/) (Composition API, `<script setup>`) and [Vue Router](https://router.vuejs.org/)
+- [vue-i18n](https://vue-i18n.intlify.dev/) for translations
+- [Vite](https://vite.dev/) for development and builds
+- Plain CSS with design tokens (`src/assets/theme.css`), no UI framework
+- [EmailJS](https://www.emailjs.com/) for the contact form
+- ESLint + Prettier, Vitest
 
-## ⚡ Technologies & Tools
-I mainly work with:
+## Project structure
 
-<div align="center">
-  <span>🌐 Vue 3</span> • 
-  <span>⚛ React</span> • 
-  <span>🟨 JavaScript (ES6+)</span> • 
-  <span>🟩 Node.js</span> • 
-  <span>💨 Vite</span> • 
-  <span>🎨 Tailwind CSS</span> • 
-  <span>📡 Fetch API / Axios</span>
-</div>
-<br></br>
-<div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGs4aDE4ZTc3aXFpeDRkMGFzMmc3MXpkNzN0bWhyeW02bXExNjdrayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CTX0ivSQbI78A/giphy.gif" />
-</div>
-
-
----
-
-## 🌱 How To Explore
-You can clone and run this portfolio locally to explore the code and projects:
-
-```bash
-# Clone the repository
-git clone https://github.com/noaregui/mi-portfolio.git
-
-# Navigate into the folder
-cd mi-portfolio
-
-# Install dependencies
-npm install
-
-# Run the development server
-npm run dev
-
-# Build for production
-npm run build
+```
+src/
+├── assets/        global styles (reset, design tokens, base) and images
+├── components/    reusable components; sections/ holds the Home sections
+├── composables/   shared logic (section scrolling and scroll-spy)
+├── data/          site content: projects, services, skills, experience, links
+├── i18n/          vue-i18n setup and language detection
+├── locales/       UI texts per language
+├── router/        routes, redirects and scroll behaviour
+└── views/         pages: Home, project detail, 404
 ```
 
-<div align="center">
-  <h2>Check out my portfolio online!</h2>
-  <p>Visit my website to explore my projects and see them in action:</p>
-  <p>👉<a href="https://noaregui.github.io/Web-portfolio/" target="_blank">https://noaregui.github.io/Web-portfolio/</a></p>
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExand2cjUwNjFraXliMnRrNGYxNmtsdnM5N3VkZGcyMmFwa2d1c3JrbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ztfno2Qtm2dVxS81f5/giphy.gif" />
-</div>
+Projects are plain data files in `src/data/projects/`, one per project, with their texts in every language.
 
+## Run locally
 
+Requires Node.js `^20.19.0 || >=22.12.0`.
+
+```bash
+npm install
+npm run dev       # development server
+npm run build     # production build in dist/
+npm run lint      # ESLint
+npm test          # Vitest
+```
+
+The contact form sends emails through [EmailJS](https://www.emailjs.com/). Copy `.env.example` to `.env` (git-ignored) and fill in your EmailJS IDs.
+
+## Tests and CI
+
+Vitest covers the data files (every project complete in every language), translations, routes and redirects, language switching and the contact form. GitHub Actions runs lint, formatting, tests and the build on every pull request.
+
+## Deploy
+
+`npm run deploy` builds the site and publishes `dist/` to GitHub Pages. The build also copies `index.html` to `404.html` so deep links work on Pages.
